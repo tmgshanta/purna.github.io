@@ -1,0 +1,181 @@
+/* Google Fonts बाट नेपाली र अंग्रेजी दुवैको लागि राम्रो फन्ट आयात गर्ने */
+@import url('https://fonts.googleapis.com/css2?family=Mukta:wght@300;500;700&display=swap');
+
+:root {
+    /* मुख्य रङ्गहरू */
+    --primary-color: #007bff; /* नीलो */
+    --secondary-color: #ff8c00; /* सुन्तला */
+    --background-color: #f4f7f6; /* हल्का खैरो पृष्ठभूमि */
+    --text-color: #333;
+    --light-text-color: #777;
+    --card-bg: #fff;
+    --shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Mukta', sans-serif; /* नेपाली र अंग्रेजीका लागि */
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--background-color);
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+/* हेडर स्टाइल */
+.main-header {
+    background: var(--primary-color);
+    color: white;
+    padding: 15px 0;
+    box-shadow: var(--shadow);
+}
+
+.main-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.main-header h1 {
+    margin: 0;
+    font-size: 1.8em;
+}
+
+.main-header nav ul {
+    list-style: none;
+    display: flex;
+}
+
+.main-header nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    transition: background-color 0.3s;
+    border-radius: 5px;
+}
+
+.main-header nav ul li a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* प्रोफाइल कार्ड स्टाइल */
+.profile-card {
+    background: var(--card-bg);
+    padding: 30px;
+    margin: 30px 0;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    border-left: 5px solid var(--secondary-color); /* रङ्गीन जोड */
+}
+
+.profile-img {
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border: 5px solid var(--primary-color);
+}
+
+.profile-info h2 {
+    color: var(--primary-color);
+    margin-top: 0;
+}
+
+.tagline {
+    font-style: italic;
+    color: var(--secondary-color);
+    margin-bottom: 15px;
+}
+
+/* पोस्ट सूची स्टाइल */
+.posts-list {
+    padding: 20px 0;
+}
+
+.posts-list h3 {
+    border-bottom: 2px solid var(--primary-color);
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    color: var(--primary-color);
+}
+
+.post-summary {
+    background: var(--card-bg);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s;
+}
+
+.post-summary:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.post-summary h4 a {
+    color: var(--secondary-color);
+    text-decoration: none;
+    font-size: 1.5em;
+    transition: color 0.3s;
+}
+
+.post-summary h4 a:hover {
+    color: var(--primary-color);
+}
+
+.post-meta {
+    font-size: 0.85em;
+    color: var(--light-text-color);
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+.read-more {
+    display: inline-block;
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* फुटर स्टाइल */
+.main-footer {
+    background: var(--text-color);
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 30px;
+    font-size: 0.9em;
+}
+
+/* Responsive Design (सानो स्क्रिनका लागि) */
+@media (max-width: 768px) {
+    .main-header .container {
+        flex-direction: column;
+        text-align: center;
+    }
+    .main-header nav ul {
+        margin-top: 10px;
+    }
+    .profile-card {
+        flex-direction: column;
+        text-align: center;
+    }
+    .profile-img {
+        margin-bottom: 15px;
+    }
+}
